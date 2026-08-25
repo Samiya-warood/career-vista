@@ -1,0 +1,372 @@
+{
+  "streams": [
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "icon": "Cpu",
+      "accent": "#5B38E8",
+      "tagline": "For students who want to build software, work with data or move into technology.",
+      "interests": ["Solving logical problems", "Building apps or websites", "Working with computers for long stretches", "Automating repetitive things", "Mathematics and patterns"],
+      "subjects": ["Computer Science", "Mathematics", "Physics", "English", "Statistics"],
+      "degrees": ["BS Computer Science", "BS Software Engineering", "BS Information Technology", "BS Artificial Intelligence", "BS Data Science"],
+      "careers": ["software-engineer", "data-scientist", "cyber-security-analyst", "web-developer", "ai-ml-engineer", "cloud-devops-engineer"],
+      "afterMatric": "ICS (Intermediate in Computer Science) or FSc Pre-Engineering with Computer Science.",
+      "difficulty": "Moderate",
+      "note": "The most flexible technical stream. It keeps engineering options partly open while giving you a genuine head start in programming."
+    },
+    {
+      "id": "pre-medical",
+      "name": "Pre-Medical",
+      "icon": "Stethoscope",
+      "accent": "#E0567B",
+      "tagline": "For students heading towards medicine, dentistry, pharmacy, nursing or biological sciences.",
+      "interests": ["Biology and how the body works", "Caring for people directly", "Detailed, methodical study", "Chemistry and laboratory work", "Long-term commitment to one field"],
+      "subjects": ["Biology", "Chemistry", "Physics", "English", "Urdu"],
+      "degrees": ["MBBS", "BDS", "Pharm-D", "BSc Nursing", "BS Biotechnology", "Doctor of Physical Therapy"],
+      "careers": ["doctor", "nurse", "pharmacist", "research-scientist", "agricultural-scientist"],
+      "afterMatric": "FSc Pre-Medical, followed by MDCAT for medical and dental programmes.",
+      "difficulty": "High",
+      "note": "The most demanding stream in terms of memorisation and duration. Choose it because you want the professions it leads to, not because it carries status."
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "icon": "Cog",
+      "accent": "#0EA472",
+      "tagline": "For students who want to design, build and maintain physical and technical systems.",
+      "interests": ["Understanding how machines work", "Physics and applied mathematics", "Building and testing things", "Practical problem solving", "Working on site as well as at a desk"],
+      "subjects": ["Mathematics", "Physics", "Chemistry", "English", "Technical Drawing"],
+      "degrees": ["BE Civil Engineering", "BE Mechanical Engineering", "BE Electrical Engineering", "BE Chemical Engineering", "BE Mechatronics"],
+      "careers": ["civil-engineer", "mechanical-engineer", "electrical-engineer", "architect", "cloud-devops-engineer"],
+      "afterMatric": "FSc Pre-Engineering, followed by ECAT or the relevant university entry test.",
+      "difficulty": "High",
+      "note": "Verify that any programme you apply to is accredited by the Pakistan Engineering Council before you enrol. Unaccredited degrees create serious problems later."
+    },
+    {
+      "id": "commerce",
+      "name": "Commerce",
+      "icon": "TrendingUp",
+      "accent": "#0B1736",
+      "tagline": "For students aiming at business, accounting, finance, banking or entrepreneurship.",
+      "interests": ["How businesses make money", "Working with numbers in a practical context", "Negotiating and persuading", "Organising people and processes", "Starting something of your own"],
+      "subjects": ["Accounting", "Economics", "Business Mathematics", "Business Studies", "English"],
+      "degrees": ["BBA", "BCom", "BS Accounting & Finance", "BS Economics", "ACCA or CA"],
+      "careers": ["chartered-accountant", "investment-banker", "business-analyst", "hr-manager", "digital-marketing-specialist", "product-manager"],
+      "afterMatric": "ICom (Intermediate in Commerce), or A Levels with business subjects.",
+      "difficulty": "Moderate",
+      "note": "Professional qualifications such as CA and ACCA can be started alongside or instead of a traditional degree, and often lead to higher earnings sooner."
+    },
+    {
+      "id": "arts",
+      "name": "Arts & Humanities",
+      "icon": "Palette",
+      "accent": "#7047FF",
+      "tagline": "For students drawn to law, media, design, languages, psychology or public service.",
+      "interests": ["Reading and writing at length", "Understanding people and society", "Debating and argument", "Creative and visual work", "Languages and communication"],
+      "subjects": ["English", "Psychology", "Sociology", "Fine Arts", "Political Science", "Media Studies"],
+      "degrees": ["LLB", "BS Psychology", "BS Mass Communication", "BFA Design", "BA English Literature", "BS International Relations"],
+      "careers": ["lawyer", "civil-servant", "graphic-designer", "content-writer", "teacher", "ux-designer"],
+      "afterMatric": "FA (Intermediate in Arts) with subject combinations matched to your intended degree.",
+      "difficulty": "Moderate",
+      "note": "Often underestimated. Law, civil service, design and media all lead to strong careers, and this stream keeps the widest range of them open."
+    },
+    {
+      "id": "general-science",
+      "name": "General Science",
+      "icon": "FlaskConical",
+      "accent": "#0F9BB4",
+      "tagline": "For students who like science but are not yet committed to medicine or engineering.",
+      "interests": ["Curiosity about how things work", "Laboratory experiments", "Mathematics and physics", "Research and evidence", "Teaching and explaining"],
+      "subjects": ["Mathematics", "Physics", "Chemistry", "Statistics", "English"],
+      "degrees": ["BS Mathematics", "BS Physics", "BS Chemistry", "BS Environmental Science", "BS Statistics", "BS Education"],
+      "careers": ["research-scientist", "teacher", "data-scientist", "agricultural-scientist"],
+      "afterMatric": "FSc General Science, or FSc Pre-Engineering if you may still want engineering later.",
+      "difficulty": "Moderate",
+      "note": "A good choice if you want to delay specialising. Statistics and mathematics in particular lead directly into data careers that pay well."
+    }
+  ],
+  "cv": {
+    "intro": "A CV is not a biography. It is a one-page argument that you can do a specific job, aimed at a reader who will spend about thirty seconds on their first pass.",
+    "sections": [
+      {
+        "id": "basics",
+        "title": "Resume Basics",
+        "icon": "FileText",
+        "intro": "Get these right before worrying about anything else.",
+        "points": [
+          "One page for students and freshers, two pages maximum after several years of experience",
+          "Always send a PDF, named with your own name and the role",
+          "Use one clean typeface at 10 to 12 point, with generous white space",
+          "Write in reverse chronological order, newest first",
+          "Tailor the wording to each application rather than sending one generic file"
+        ]
+      },
+      {
+        "id": "structure",
+        "title": "Professional CV Structure",
+        "icon": "LayoutList",
+        "intro": "The order below is what most recruiters expect, and deviating from it rarely helps.",
+        "points": [
+          "Header: name, phone, professional email, city, and one meaningful link",
+          "Professional profile: two or three lines naming the role you want",
+          "Education: degree, institution, years, grade",
+          "Experience or projects: role, organisation, dates and three result bullets",
+          "Skills: grouped as technical and professional",
+          "Certifications, achievements and activities",
+          "References available on request, or omitted entirely"
+        ]
+      },
+      {
+        "id": "education",
+        "title": "Education Section",
+        "icon": "GraduationCap",
+        "intro": "This is your strongest section as a fresher, so give it real detail.",
+        "points": [
+          "List degree title in full, not an abbreviation only you recognise",
+          "Include CGPA if it is 3.0 or above, otherwise leave it out",
+          "Name your final year project and describe it in one line",
+          "Add relevant coursework only when it maps to the job advertisement",
+          "Include scholarships, honours and academic positions held"
+        ]
+      },
+      {
+        "id": "skills",
+        "title": "Skills Section",
+        "icon": "Sparkles",
+        "intro": "Be specific, be honest, and never use progress bars.",
+        "points": [
+          "Group skills into clear categories such as languages, frameworks and tools",
+          "Order them by how relevant they are to this particular role",
+          "Never claim a skill you could not discuss for five minutes",
+          "Skip generic entries such as Microsoft Word unless the job requires them",
+          "Include language proficiency where it is relevant to the employer"
+        ]
+      },
+      {
+        "id": "experience",
+        "title": "Experience Section",
+        "icon": "Briefcase",
+        "intro": "Describe outcomes, not job descriptions.",
+        "points": [
+          "Start each bullet with a strong verb: built, led, reduced, launched, analysed",
+          "Attach a number wherever an honest one exists",
+          "Three to five bullets per role is the right density",
+          "Internships, part-time work, freelance and volunteering all count",
+          "Use past tense for finished roles and present tense for current ones"
+        ]
+      },
+      {
+        "id": "projects",
+        "title": "Projects Section",
+        "icon": "FolderGit2",
+        "intro": "For a fresher, this section frequently matters more than experience.",
+        "points": [
+          "Choose three to four projects that demonstrate different skills",
+          "For each, state the problem, what you built and the outcome",
+          "Name the technologies used in each project explicitly",
+          "Add a live link or repository link that actually works",
+          "Prefer one substantial project over five tutorial clones"
+        ]
+      }
+    ],
+    "dos": [
+      "Tailor the CV to every single application",
+      "Quantify achievements with real numbers",
+      "Keep formatting simple enough for automated screening",
+      "Use a professional email address built from your name",
+      "Proofread as a separate task, ideally the next day",
+      "Ask someone else to read it before you send it",
+      "Keep a master version containing everything, and cut it down per application"
+    ],
+    "donts": [
+      "Do not include a photograph unless the employer explicitly asks",
+      "Do not add date of birth, marital status, religion or ID number",
+      "Do not use skill rating bars or percentage meters",
+      "Do not write in the third person",
+      "Do not exaggerate a skill you cannot demonstrate",
+      "Do not use decorative fonts or more than two typefaces",
+      "Do not leave unexplained gaps of more than a year"
+    ],
+    "formats": [
+      { "name": "Reverse Chronological", "best": "Most applicants", "detail": "Lists everything newest first. The default expectation of almost every recruiter and screening system." },
+      { "name": "Functional / Skills-based", "best": "Career changers", "detail": "Leads with skill groups rather than dates. Useful when your history does not read as a straight line, but treated with some suspicion." },
+      { "name": "Combination", "best": "Experienced professionals", "detail": "A short skills summary at the top, then a full chronological history beneath it." },
+      { "name": "Academic CV", "best": "Research and teaching", "detail": "Longer than one page. Includes publications, conferences, teaching experience and grants." }
+    ]
+  },
+  "interview": {
+    "intro": "Interviews reward preparation far more than natural confidence. Almost every question you will face falls into one of the categories below.",
+    "hrQuestions": [
+      { "q": "Tell me about yourself.", "a": "Give ninety seconds in three parts: who you are professionally now, one relevant thing you have done, and why this role is the logical next step. Do not narrate your childhood." },
+      { "q": "Why do you want to work here?", "a": "Name something specific about the company: a product, a market position, a recent announcement. Generic praise signals that you did no research." },
+      { "q": "What is your greatest strength?", "a": "Pick one strength that the job description actually asks for, then prove it with a short example rather than an adjective." },
+      { "q": "What is your greatest weakness?", "a": "Name a real one, then describe the concrete steps you have taken about it. Avoid the disguised boast about being a perfectionist." },
+      { "q": "Where do you see yourself in five years?", "a": "Show ambition that fits a plausible path within this organisation. You do not need a precise title, but you do need a direction." },
+      { "q": "Why should we hire you?", "a": "Match your top two or three qualifications directly to their stated requirements, then close on what you would bring that is less common." },
+      { "q": "Tell me about a time you failed.", "a": "Choose a genuine failure, take clear responsibility, and spend most of the answer on what changed afterwards." },
+      { "q": "How do you handle pressure?", "a": "Describe your actual method: how you prioritise, when you ask for help, how you communicate risk. Give a specific example." },
+      { "q": "What are your salary expectations?", "a": "Give a researched range rather than a single figure, and say you are flexible for the right role." },
+      { "q": "Do you have any questions for us?", "a": "Always yes. Ask about the team, how success is measured in the first six months, or what the biggest current challenge is." }
+    ],
+    "technicalTips": [
+      "Revise the fundamentals of your field rather than only the newest tools",
+      "Be ready to explain any technology listed on your CV in depth",
+      "Talk through your reasoning out loud during problem solving",
+      "Say clearly when you do not know something, then describe how you would find out",
+      "Prepare one project you can discuss end to end, including what you would change",
+      "Practise writing code or diagrams by hand or on a whiteboard"
+    ],
+    "communication": [
+      "Pause for two seconds before answering rather than filling silence",
+      "Structure longer answers as situation, action, result",
+      "Keep answers to under two minutes unless invited to continue",
+      "Mirror the interviewer's level of formality",
+      "Ask for clarification instead of answering the wrong question confidently",
+      "Close by restating your interest in the role in one sentence"
+    ],
+    "bodyLanguage": [
+      "Enter unhurried, with an upright posture",
+      "Offer a firm handshake and brief, natural eye contact",
+      "Sit back fully in the chair rather than perching on the edge",
+      "Keep hands visible and still; avoid fidgeting with a pen",
+      "Nod while listening to show engagement",
+      "For online interviews, look at the camera rather than the screen"
+    ],
+    "mistakes": [
+      "Arriving late, or logging in without testing the connection",
+      "Not knowing what the company does",
+      "Speaking negatively about a previous employer or institution",
+      "Rambling well past the point of the question",
+      "Having no questions at the end",
+      "Asking about salary and leave in the first five minutes",
+      "Reciting memorised answers without listening to what was asked"
+    ],
+    "practiceTips": [
+      "Record yourself answering five common questions and watch it back",
+      "Run a mock interview with someone who will be honest with you",
+      "Prepare six stories that can be reshaped to fit most behavioural questions",
+      "Print your CV and be ready to justify every line on it",
+      "Research your interviewers if you know their names",
+      "Write down every question you were asked after each real interview"
+    ]
+  },
+  "admission": {
+    "cards": [
+      {
+        "id": "stream-selection",
+        "title": "Stream Selection",
+        "icon": "Compass",
+        "description": "Compare Pre-Medical, Pre-Engineering, ICS, ICom and FA against your own interests before you commit two years.",
+        "link": "/stream-selector",
+        "cta": "Open Stream Selector"
+      },
+      {
+        "id": "study-abroad",
+        "title": "Study Abroad",
+        "icon": "Plane",
+        "description": "Country options, entry tests, funding and a realistic month-by-month application timeline.",
+        "link": "/resources",
+        "cta": "View Guides"
+      },
+      {
+        "id": "interview-tips",
+        "title": "Interview Tips",
+        "icon": "MessagesSquare",
+        "description": "The questions you will be asked, how to structure answers, and what to do in the room.",
+        "link": "/interview-preparation",
+        "cta": "Start Preparing"
+      },
+      {
+        "id": "resume-guidelines",
+        "title": "Resume Guidelines",
+        "icon": "FileText",
+        "description": "Structure, wording and formatting rules for a CV that survives the first screening.",
+        "link": "/cv-guidance",
+        "cta": "Read CV Guide"
+      }
+    ],
+    "sections": [
+      {
+        "id": "entry-tests",
+        "title": "Entry Tests You Should Know About",
+        "icon": "ClipboardCheck",
+        "intro": "Most competitive programmes are gated behind one of these, and each needs months rather than weeks of preparation.",
+        "points": [
+          "MDCAT for MBBS and BDS admissions",
+          "ECAT and university-specific tests for engineering programmes",
+          "NTS NAT and university admission tests for general programmes",
+          "LAT for LLB admission",
+          "GRE or GMAT for postgraduate study abroad",
+          "IELTS or TOEFL for English language proficiency"
+        ]
+      },
+      {
+        "id": "abroad",
+        "title": "Studying Abroad: What It Actually Takes",
+        "icon": "Globe2",
+        "intro": "The academic requirement is only part of it. Plan the financial and administrative side just as carefully.",
+        "points": [
+          "Language test results valid on the date the programme starts",
+          "Proof of funds covering tuition and living costs",
+          "A statement of purpose written specifically for each university",
+          "Two or three academic references arranged well in advance",
+          "Attested and, where required, translated academic documents",
+          "A visa application submitted immediately after accepting an offer"
+        ]
+      },
+      {
+        "id": "coaching",
+        "title": "Choosing Coaching and Preparation Support",
+        "icon": "Users",
+        "intro": "Coaching helps some students significantly and others not at all. Judge it on these points rather than advertising.",
+        "points": [
+          "Ask for verified results from the last two intakes, not lifetime claims",
+          "Check the actual class size you will be sitting in",
+          "Sit a trial class before paying any full fee",
+          "Confirm how many full-length mock tests are included",
+          "Be clear that self-study discipline still decides most outcomes"
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "A Realistic Admission Timeline",
+        "icon": "CalendarClock",
+        "intro": "Working backwards from the deadline is the single most useful thing you can do.",
+        "points": [
+          "Twelve months before: shortlist programmes and note every deadline",
+          "Nine months before: begin entry test preparation seriously",
+          "Six months before: request documents, transcripts and references",
+          "Four months before: sit entry tests and language tests",
+          "Three months before: submit applications and scholarship forms",
+          "One month before: confirm admission, fees and accommodation"
+        ]
+      }
+    ]
+  },
+  "userTypes": [
+    {
+      "id": "student",
+      "title": "Student",
+      "subtitle": "Grades 8 - 12",
+      "icon": "BookOpen",
+      "description": "Explore careers based on your interests and current academic stage, and choose a stream with confidence.",
+      "accent": "#5B38E8"
+    },
+    {
+      "id": "graduate",
+      "title": "Graduate",
+      "subtitle": "UG / PG",
+      "icon": "GraduationCap",
+      "description": "Discover the career paths open to you after graduation and prepare properly for your first role.",
+      "accent": "#4C8DFF"
+    },
+    {
+      "id": "professional",
+      "title": "Working Professional",
+      "subtitle": "Career Growth / Career Change",
+      "icon": "Briefcase",
+      "description": "Explore growth opportunities, adjacent roles and realistic routes into a new career direction.",
+      "accent": "#0EA472"
+    }
+  ]
+}

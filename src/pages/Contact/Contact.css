@@ -1,0 +1,156 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 26px;
+  align-items: start;
+}
+
+.contact-info h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: 18px; }
+
+.contact-details { display: flex; flex-direction: column; gap: 14px; margin-bottom: 22px; }
+.contact-details li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color .18s var(--ease);
+}
+.contact-details li:hover { border-color: var(--border-strong); }
+
+.contact-title-accent {
+  background: linear-gradient(96deg, #1170F0 0%, var(--blue-soft) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.contact-info-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #E7F0FF 0%, #D8E6FF 100%);
+  border: 1px solid #D2E1FF;
+  color: #1170F0;
+  flex-shrink: 0;
+}
+.contact-info-icon svg { display: block; }
+
+.contact-detail-text { min-width: 0; }
+
+.contact-detail-text small {
+  display: block;
+  font-size: .73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--text-2);
+  margin-bottom: 4px;
+}
+.contact-detail-text a,
+.contact-detail-text strong {
+  display: block;
+  font-size: .92rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.45;
+  word-break: break-word;
+}
+.contact-detail-text a:hover { color: #1170F0; }
+.contact-detail-note { display: block; font-size: .78rem; color: var(--text-2); margin-top: 4px; }
+
+.contact-map {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.contact-map-frame {
+  position: relative;
+  height: 210px;
+  background: var(--blue-light);
+  border-bottom: 1px solid var(--border);
+}
+.contact-map-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: saturate(1.05);
+}
+
+.contact-map-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 18px 20px 20px;
+}
+.contact-map-body strong {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+.contact-map-body span { font-size: .84rem; font-weight: 500; color: var(--text-2); line-height: 1.5; }
+
+.contact-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  margin-top: 12px;
+  padding: 0 18px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, #1170F0 0%, var(--blue-soft) 100%);
+  color: #fff;
+  font-size: .86rem;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(17, 112, 240, .26);
+  transition: transform .18s var(--ease), box-shadow .18s var(--ease), filter .18s var(--ease);
+}
+.contact-map-link:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 10px 24px rgba(17, 112, 240, .34);
+}
+.contact-map-link svg { flex-shrink: 0; }
+
+.contact-feedback-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: var(--purple-light);
+  font-size: .87rem;
+  font-weight: 600;
+  color: var(--purple-dark);
+  transition: background .18s var(--ease);
+}
+.contact-feedback-link:hover { background: #E5DEFF; color: var(--purple-dark); }
+
+.contact-form-card { padding: 32px 34px; }
+.contact-form { display: flex; flex-direction: column; gap: 20px; }
+.contact-form h2 { font-size: 1.25rem; }
+.contact-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.contact-note { font-size: .8rem; text-align: center; color: var(--text-2); }
+.contact-success-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+
+@media (max-width: 940px) {
+  .contact-layout { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 620px) {
+  .contact-form-card { padding: 24px 20px; }
+  .contact-form-row { grid-template-columns: 1fr; gap: 16px; }
+  .contact-success-actions .btn { flex: 1; }
+}

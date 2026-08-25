@@ -1,0 +1,222 @@
+[
+  {
+    "id": "v1",
+    "title": "How to Choose the Right Career",
+    "description": "A practical walkthrough of how to pick a career path you will still be happy with years from now.",
+    "thumbnail": "https://img.youtube.com/vi/Py_4e0dEzEY/hqdefault.jpg",
+    "duration": "12:41",
+    "category": "Career Guidance",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/Py_4e0dEzEY",
+    "watchUrl": "https://www.youtube.com/watch?v=Py_4e0dEzEY"
+  },
+  {
+    "id": "v2",
+    "title": "Find Your Career Path in 7 Simple Steps",
+    "description": "Seven clear steps that take you from unsure to a shortlist of careers worth exploring properly.",
+    "thumbnail": "https://img.youtube.com/vi/zhpcgpqWc1Q/hqdefault.jpg",
+    "duration": "09:18",
+    "category": "Career Guidance",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/zhpcgpqWc1Q",
+    "watchUrl": "https://www.youtube.com/watch?v=zhpcgpqWc1Q"
+  },
+  {
+    "id": "v3",
+    "title": "Career Planning for Students",
+    "description": "A full career seminar for school students on discovering strengths and mapping a realistic path.",
+    "thumbnail": "https://img.youtube.com/vi/Jk__b76utf8/hqdefault.jpg",
+    "duration": "24:07",
+    "category": "Career Guidance",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/Jk__b76utf8",
+    "watchUrl": "https://www.youtube.com/watch?v=Jk__b76utf8"
+  },
+  {
+    "id": "v4",
+    "title": "Career in Data Science",
+    "description": "What data scientists actually do, which qualifications matter and how the job market really looks.",
+    "thumbnail": "https://img.youtube.com/vi/TktaRDg7maQ/hqdefault.jpg",
+    "duration": "18:32",
+    "category": "Career Talks",
+    "level": "Intermediate",
+    "videoUrl": "https://www.youtube.com/embed/TktaRDg7maQ",
+    "watchUrl": "https://www.youtube.com/watch?v=TktaRDg7maQ"
+  },
+  {
+    "id": "v5",
+    "title": "Career in Cyber Security",
+    "description": "A step by step guide to starting a cyber security career, including certifications and first roles.",
+    "thumbnail": "https://img.youtube.com/vi/Kwvgqv6NyZ4/hqdefault.jpg",
+    "duration": "21:55",
+    "category": "Career Talks",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/Kwvgqv6NyZ4",
+    "watchUrl": "https://www.youtube.com/watch?v=Kwvgqv6NyZ4"
+  },
+  {
+    "id": "v6",
+    "title": "Career in UI / UX Design",
+    "description": "A beginner's guide to becoming a UI/UX designer, from first tools to a portfolio that gets replies.",
+    "thumbnail": "https://img.youtube.com/vi/_MFBAtFLNKc/hqdefault.jpg",
+    "duration": "15:44",
+    "category": "Career Talks",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/_MFBAtFLNKc",
+    "watchUrl": "https://www.youtube.com/watch?v=_MFBAtFLNKc"
+  },
+  {
+    "id": "v7",
+    "title": "A Day in the Life of a Software Engineer",
+    "description": "An honest look at what an ordinary working day looks like inside a software engineering team.",
+    "thumbnail": "https://img.youtube.com/vi/j1fc0FlCjyI/hqdefault.jpg",
+    "duration": "11:26",
+    "category": "Career Journeys",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/j1fc0FlCjyI",
+    "watchUrl": "https://www.youtube.com/watch?v=j1fc0FlCjyI"
+  },
+  {
+    "id": "v8",
+    "title": "Career Journey of a Successful Professional",
+    "description": "How one professional switched fields and became a data scientist, including what went wrong along the way.",
+    "thumbnail": "https://img.youtube.com/vi/QhB0T9HAHlY/hqdefault.jpg",
+    "duration": "16:03",
+    "category": "Career Journeys",
+    "level": "Intermediate",
+    "videoUrl": "https://www.youtube.com/embed/QhB0T9HAHlY",
+    "watchUrl": "https://www.youtube.com/watch?v=QhB0T9HAHlY"
+  },
+  {
+    "id": "v9",
+    "title": "Skills You Need for a Successful Career",
+    "description": "The soft skills employers consistently look for, and practical ways to build each one.",
+    "thumbnail": "https://img.youtube.com/vi/t47wvWf1-vA/hqdefault.jpg",
+    "duration": "13:12",
+    "category": "Skill Development",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/t47wvWf1-vA",
+    "watchUrl": "https://www.youtube.com/watch?v=t47wvWf1-vA"
+  },
+  {
+    "id": "v10",
+    "title": "How to Build Your Professional Skills",
+    "description": "Twenty soft skills for students and professionals, explained with everyday workplace examples.",
+    "thumbnail": "https://img.youtube.com/vi/V7Y3D2yMXjQ/hqdefault.jpg",
+    "duration": "27:40",
+    "category": "Skill Development",
+    "level": "Intermediate",
+    "videoUrl": "https://www.youtube.com/embed/V7Y3D2yMXjQ",
+    "watchUrl": "https://www.youtube.com/watch?v=V7Y3D2yMXjQ"
+  },
+  {
+    "id": "v11",
+    "title": "Top 10 HR Interview Questions",
+    "description": "The ten questions almost every fresher is asked, with sample answers you can adapt to your own story.",
+    "thumbnail": "https://img.youtube.com/vi/_TsNow3fUYo/hqdefault.jpg",
+    "duration": "17:09",
+    "category": "Interview Preparation",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/_TsNow3fUYo",
+    "watchUrl": "https://www.youtube.com/watch?v=_TsNow3fUYo"
+  },
+  {
+    "id": "v12",
+    "title": "How to Introduce Yourself in an Interview",
+    "description": "A repeatable structure for answering tell me about yourself without rambling or freezing.",
+    "thumbnail": "https://img.youtube.com/vi/D_1gOFtB_R0/hqdefault.jpg",
+    "duration": "10:52",
+    "category": "Interview Preparation",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/D_1gOFtB_R0",
+    "watchUrl": "https://www.youtube.com/watch?v=D_1gOFtB_R0"
+  },
+  {
+    "id": "v13",
+    "title": "Common Interview Mistakes",
+    "description": "The avoidable errors that cost candidates offers, and what to do instead in each situation.",
+    "thumbnail": "https://img.youtube.com/vi/cBBtkvw-fwY/hqdefault.jpg",
+    "duration": "14:20",
+    "category": "Interview Preparation",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/cBBtkvw-fwY",
+    "watchUrl": "https://www.youtube.com/watch?v=cBBtkvw-fwY"
+  },
+  {
+    "id": "v14",
+    "title": "Interview Body Language Tips",
+    "description": "Six body language habits that make you read as confident and prepared before you say a word.",
+    "thumbnail": "https://img.youtube.com/vi/t3ILREyQRh4/hqdefault.jpg",
+    "duration": "08:36",
+    "category": "Interview Preparation",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/t3ILREyQRh4",
+    "watchUrl": "https://www.youtube.com/watch?v=t3ILREyQRh4"
+  },
+  {
+    "id": "v15",
+    "title": "Mock Interview for Fresh Graduates",
+    "description": "A full sample interview for a fresh graduate with commentary on how each answer could be improved.",
+    "thumbnail": "https://img.youtube.com/vi/gXu7Vs4XVcs/hqdefault.jpg",
+    "duration": "19:47",
+    "category": "Interview Preparation",
+    "level": "Intermediate",
+    "videoUrl": "https://www.youtube.com/embed/gXu7Vs4XVcs",
+    "watchUrl": "https://www.youtube.com/watch?v=gXu7Vs4XVcs"
+  },
+  {
+    "id": "v16",
+    "title": "Expert Advice for Career Growth",
+    "description": "A working data scientist answers the questions people actually ask about breaking in and moving up.",
+    "thumbnail": "https://img.youtube.com/vi/6MXJ1ZAGNFI/hqdefault.jpg",
+    "duration": "22:14",
+    "category": "Experts",
+    "level": "Intermediate",
+    "videoUrl": "https://www.youtube.com/embed/6MXJ1ZAGNFI",
+    "watchUrl": "https://www.youtube.com/watch?v=6MXJ1ZAGNFI"
+  },
+  {
+    "id": "v17",
+    "title": "Student Career Panel Discussion",
+    "description": "Practical career planning strategies for university students preparing for life after graduation.",
+    "thumbnail": "https://img.youtube.com/vi/MqxyQA1XFeY/hqdefault.jpg",
+    "duration": "31:08",
+    "category": "Student Panels",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/MqxyQA1XFeY",
+    "watchUrl": "https://www.youtube.com/watch?v=MqxyQA1XFeY"
+  },
+  {
+    "id": "v18",
+    "title": "How to Build a Strong CV",
+    "description": "Five rules for writing a CV that survives the first screening and earns an actual interview.",
+    "thumbnail": "https://img.youtube.com/vi/3agP4x8LYFM/hqdefault.jpg",
+    "duration": "12:03",
+    "category": "CV Guidance",
+    "level": "Beginner",
+    "videoUrl": "https://www.youtube.com/embed/3agP4x8LYFM",
+    "watchUrl": "https://www.youtube.com/watch?v=3agP4x8LYFM"
+  },
+  {
+    "id": "v19",
+    "title": "Future Career Trends & Opportunities",
+    "description": "Which jobs and skills are expected to matter by 2030, and how to position yourself for them now.",
+    "thumbnail": "https://img.youtube.com/vi/RL2-xR-k7DE/hqdefault.jpg",
+    "duration": "15:29",
+    "category": "Industry Trends",
+    "level": "Intermediate",
+    "videoUrl": "https://www.youtube.com/embed/RL2-xR-k7DE",
+    "watchUrl": "https://www.youtube.com/watch?v=RL2-xR-k7DE"
+  },
+  {
+    "id": "v20",
+    "title": "Career Opportunities in IT and Emerging Technologies",
+    "description": "The skills that will be most in demand across technology roles, and where the new openings are appearing.",
+    "thumbnail": "https://img.youtube.com/vi/j4Gl9aaE0-8/hqdefault.jpg",
+    "duration": "13:55",
+    "category": "Industry Trends",
+    "level": "Intermediate",
+    "videoUrl": "https://www.youtube.com/embed/j4Gl9aaE0-8",
+    "watchUrl": "https://www.youtube.com/watch?v=j4Gl9aaE0-8"
+  }
+]

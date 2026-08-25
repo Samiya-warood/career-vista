@@ -1,0 +1,14 @@
+.stat-counter .stat-value {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 1px;
+}
+
+.stat-counter .stat-number {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.stat-counter .stat-suffix {
+  font-weight: 800;
+}

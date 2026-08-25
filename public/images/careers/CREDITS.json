@@ -1,0 +1,222 @@
+{
+  "source": "Openverse (openverse.org)",
+  "note": "CC0 / Public Domain Mark unless a BY licence is listed.",
+  "images": [
+    {
+      "id": "agricultural-scientist",
+      "title": "Cornfield at Wilson's farm, Warwick, 1897",
+      "creator": "Queensland State Archives",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/60455048@N02/8279669634"
+    },
+    {
+      "id": "ai-ml-engineer",
+      "title": "Multimodal AI: Ethical Dilemmas",
+      "creator": "Wesley Fryer",
+      "license": "BY",
+      "version": "2.0",
+      "source": "https://www.flickr.com/photos/31442459@N00/53410039756"
+    },
+    {
+      "id": "architect",
+      "title": "International Space Station blueprint",
+      "creator": "DMolybdenum",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/165445115@N07/44304304270"
+    },
+    {
+      "id": "business-analyst",
+      "title": "Investment sticker on laptop",
+      "creator": "Artem Beliaikin",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/157635012@N07/49193797316"
+    },
+    {
+      "id": "chartered-accountant",
+      "title": "Accounting Finance",
+      "creator": "Wilfred Iven",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://stocksnap.io/photo/accounting-finance-JONMP7TPGK"
+    },
+    {
+      "id": "civil-engineer",
+      "title": "2015.04 - Amsterdam photo of construction-site - Building Crane & piling equipment in a excavation pit, in de Pijp - Ferdinand Bolstaat; geotagged free urban picture, in public domain / Commons CCO; city photography by Fons Heijnsbroek, The Netherlands",
+      "creator": "Amsterdam free photos & pictures of the Dutch city",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/104736837@N03/17097169007"
+    },
+    {
+      "id": "civil-servant",
+      "title": "Parliament House, Cnr Alice and George Streets, Brisbane, c 1890",
+      "creator": "Queensland State Archives",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/60455048@N02/8278633789"
+    },
+    {
+      "id": "cloud-devops-engineer",
+      "title": "Free computer server room image",
+      "creator": "Unknown",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.rawpixel.com/image/5912401/image-public-domain-black-technology"
+    },
+    {
+      "id": "content-writer",
+      "title": "Writing in Notebook at Desk",
+      "creator": "Image Catalog",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/132795455@N08/18692128651"
+    },
+    {
+      "id": "cyber-security-analyst",
+      "title": "Security broken",
+      "creator": "DennisM2",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/14674348@N04/32861719652"
+    },
+    {
+      "id": "data-scientist",
+      "title": "Futuristic Data",
+      "creator": "Altered Reality",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://stocksnap.io/photo/futuristic-data-U4TACBBYTL"
+    },
+    {
+      "id": "digital-marketing-specialist",
+      "title": "Sunset view in Rialto Ca.",
+      "creator": "prouddigitalmedia",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/152628868@N03/35974255512"
+    },
+    {
+      "id": "doctor",
+      "title": "happy senior patient with friendly female nurse",
+      "creator": "agilemktg1",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/68716695@N06/29609199652"
+    },
+    {
+      "id": "electrical-engineer",
+      "title": "Dg class Diesel-Electric locomotives.",
+      "creator": "Bernard Spragg",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/88123769@N02/40128400625"
+    },
+    {
+      "id": "graphic-designer",
+      "title": "Watercolor palette clipart, illustration vector",
+      "creator": "Unknown",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.rawpixel.com/image/6329612/vector-sticker-watercolor-art"
+    },
+    {
+      "id": "hr-manager",
+      "title": "Nuclear Security in Big Cities (02pea0836)",
+      "creator": "IAEA Imagebank",
+      "license": "BY",
+      "version": "2.0",
+      "source": "https://www.flickr.com/photos/35068899@N03/45273403325"
+    },
+    {
+      "id": "investment-banker",
+      "title": "Vulpes pilum mutat.",
+      "creator": "Elena Regina",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/132574141@N04/44189650101"
+    },
+    {
+      "id": "lawyer",
+      "title": "Courtroom One Gavel",
+      "creator": "Joe Gratz",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/63126465@N00/117048243"
+    },
+    {
+      "id": "mechanical-engineer",
+      "title": "10311242",
+      "creator": "Biblioteca Rector Machado y Nuñez",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/37667416@N04/5342846246"
+    },
+    {
+      "id": "nurse",
+      "title": "Davidson Road War Hospital, Croydon, London, England - Nov 27th, 1917",
+      "creator": "Aussie~mobs",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/70994841@N07/15454101956"
+    },
+    {
+      "id": "pharmacist",
+      "title": "Medications",
+      "creator": "freestocks.org",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/135396164@N05/28531160554"
+    },
+    {
+      "id": "product-manager",
+      "title": "Team Meeting",
+      "creator": "Startup Stock Photos",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://stocksnap.io/photo/team-meeting-VQXYE2ZEHC"
+    },
+    {
+      "id": "research-scientist",
+      "title": "20131106-OSEC-LSC-0524",
+      "creator": "USDAgov",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/41284017@N08/10764768245"
+    },
+    {
+      "id": "software-engineer",
+      "title": "water droplet on the screen",
+      "creator": "rick",
+      "license": "BY",
+      "version": "2.0",
+      "source": "https://www.flickr.com/photos/35034361412@N01/2425394931"
+    },
+    {
+      "id": "teacher",
+      "title": "Salisbury State High School, Physics - Brisbane",
+      "creator": "Queensland State Archives",
+      "license": "PDM",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/60455048@N02/40344733782"
+    },
+    {
+      "id": "ux-designer",
+      "title": "Boxes, user interface design wire frames",
+      "creator": "Wonderlane",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.flickr.com/photos/71401718@N00/2347215646"
+    },
+    {
+      "id": "web-developer",
+      "title": "",
+      "creator": "Unknown",
+      "license": "CC0",
+      "version": "1.0",
+      "source": "https://www.rawpixel.com/image/5959058/free-public-domain-cc0-photo"
+    }
+  ]
+}

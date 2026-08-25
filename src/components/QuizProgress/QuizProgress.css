@@ -1,0 +1,45 @@
+.quiz-progress { display: flex; flex-direction: column; gap: 11px; }
+
+.quiz-progress-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.quiz-progress-step { font-size: .88rem; color: var(--text-2); font-weight: 500; }
+.quiz-progress-step strong { color: var(--text); font-weight: 700; }
+.quiz-progress-count { font-size: .78rem; color: var(--text-2); }
+
+.quiz-progress-track {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--border);
+  overflow: hidden;
+}
+
+.quiz-progress-bar {
+  display: block;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--purple), var(--blue-soft));
+  transition: width .4s var(--ease);
+}
+
+.quiz-progress-dots { display: flex; gap: 5px; flex-wrap: wrap; }
+
+.quiz-dot {
+  width: 100%;
+  max-width: 26px;
+  flex: 1;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--border);
+  transition: background .3s var(--ease);
+}
+.quiz-dot.is-done { background: var(--purple-light); }
+.quiz-dot.is-current { background: var(--purple); }
+
+@media (max-width: 600px) {
+  .quiz-progress-dots { display: none; }
+}

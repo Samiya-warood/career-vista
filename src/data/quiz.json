@@ -1,0 +1,197 @@
+{
+  "traits": {
+    "technology": {
+      "label": "Technology & Systems",
+      "stream": "Computer Science & Technology",
+      "summary": "You enjoy building with software, understanding how systems work and solving problems with technology."
+    },
+    "analytical": {
+      "label": "Analysis & Numbers",
+      "stream": "Data, Finance & Analysis",
+      "summary": "You think in patterns and evidence. Careers that involve data, logic and structured reasoning suit you well."
+    },
+    "creative": {
+      "label": "Creativity & Expression",
+      "stream": "Design, Media & Creative Arts",
+      "summary": "You are drawn to making things that look and feel right, and to communicating ideas visually."
+    },
+    "people": {
+      "label": "People & Communication",
+      "stream": "Social, Education & Human Services",
+      "summary": "You are energised by working with people, explaining things clearly and helping others progress."
+    },
+    "science": {
+      "label": "Science & Discovery",
+      "stream": "Pre-Medical & Applied Sciences",
+      "summary": "You are curious about how the natural world works and comfortable with detailed, methodical study."
+    },
+    "leadership": {
+      "label": "Leadership & Enterprise",
+      "stream": "Business, Management & Administration",
+      "summary": "You like taking ownership, organising people around a goal and being accountable for the outcome."
+    },
+    "hands-on": {
+      "label": "Practical & Hands-on",
+      "stream": "Engineering & Applied Technology",
+      "summary": "You learn best by doing. Practical, physical and technical work holds your attention."
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which activity do you enjoy the most?",
+      "category": "Interests",
+      "options": [
+        { "id": "a", "text": "Solving difficult problems", "scores": { "analytical": 3, "technology": 1 } },
+        { "id": "b", "text": "Building or repairing things", "scores": { "hands-on": 3, "technology": 1 } },
+        { "id": "c", "text": "Helping and supporting people", "scores": { "people": 3, "science": 1 } },
+        { "id": "d", "text": "Creating designs and visuals", "scores": { "creative": 3 } },
+        { "id": "e", "text": "Working with computers and software", "scores": { "technology": 3, "analytical": 1 } },
+        { "id": "f", "text": "Leading a team towards a goal", "scores": { "leadership": 3, "people": 1 } }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Which school subject do you look forward to most?",
+      "category": "Academics",
+      "options": [
+        { "id": "a", "text": "Mathematics", "scores": { "analytical": 3, "technology": 1 } },
+        { "id": "b", "text": "Biology or Chemistry", "scores": { "science": 3 } },
+        { "id": "c", "text": "Physics", "scores": { "hands-on": 2, "science": 2 } },
+        { "id": "d", "text": "Art or Design", "scores": { "creative": 3 } },
+        { "id": "e", "text": "Business Studies or Economics", "scores": { "leadership": 3, "analytical": 1 } },
+        { "id": "f", "text": "Languages or Social Studies", "scores": { "people": 3, "creative": 1 } }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "You have a free weekend. What do you actually end up doing?",
+      "category": "Personality",
+      "options": [
+        { "id": "a", "text": "Trying out a new app, tool or piece of code", "scores": { "technology": 3 } },
+        { "id": "b", "text": "Sketching, editing or making something creative", "scores": { "creative": 3 } },
+        { "id": "c", "text": "Volunteering or spending time with people", "scores": { "people": 3 } },
+        { "id": "d", "text": "Reading about science or watching documentaries", "scores": { "science": 3 } },
+        { "id": "e", "text": "Fixing something around the house", "scores": { "hands-on": 3 } },
+        { "id": "f", "text": "Planning a small business idea or side project", "scores": { "leadership": 3, "analytical": 1 } }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "How do you prefer to solve a problem?",
+      "category": "Work Style",
+      "options": [
+        { "id": "a", "text": "Break it into steps and analyse the data", "scores": { "analytical": 3 } },
+        { "id": "b", "text": "Experiment until something works", "scores": { "hands-on": 2, "technology": 2 } },
+        { "id": "c", "text": "Talk it through with other people", "scores": { "people": 3 } },
+        { "id": "d", "text": "Look for an original, unconventional angle", "scores": { "creative": 3 } },
+        { "id": "e", "text": "Research what the evidence says first", "scores": { "science": 3, "analytical": 1 } },
+        { "id": "f", "text": "Decide quickly and take responsibility for it", "scores": { "leadership": 3 } }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "Which work environment appeals to you most?",
+      "category": "Environment",
+      "options": [
+        { "id": "a", "text": "A technology office or working remotely", "scores": { "technology": 3 } },
+        { "id": "b", "text": "A hospital, clinic or laboratory", "scores": { "science": 3, "people": 1 } },
+        { "id": "c", "text": "A design studio or creative agency", "scores": { "creative": 3 } },
+        { "id": "d", "text": "A construction site, plant or workshop", "scores": { "hands-on": 3 } },
+        { "id": "e", "text": "A corporate office or boardroom", "scores": { "leadership": 3, "analytical": 1 } },
+        { "id": "f", "text": "A school, college or community centre", "scores": { "people": 3 } }
+      ]
+    },
+    {
+      "id": "q6",
+      "question": "What do people usually come to you for?",
+      "category": "Strengths",
+      "options": [
+        { "id": "a", "text": "Fixing a device or a technical issue", "scores": { "technology": 3, "hands-on": 1 } },
+        { "id": "b", "text": "Advice when they are stuck or upset", "scores": { "people": 3 } },
+        { "id": "c", "text": "Making something look good", "scores": { "creative": 3 } },
+        { "id": "d", "text": "Explaining a difficult concept", "scores": { "science": 2, "people": 2 } },
+        { "id": "e", "text": "Organising a plan or an event", "scores": { "leadership": 3 } },
+        { "id": "f", "text": "Working out numbers and calculations", "scores": { "analytical": 3 } }
+      ]
+    },
+    {
+      "id": "q7",
+      "question": "Which of these would you be proudest to achieve?",
+      "category": "Motivation",
+      "options": [
+        { "id": "a", "text": "Launching a product that thousands of people use", "scores": { "technology": 2, "leadership": 2 } },
+        { "id": "b", "text": "Saving or improving someone's life", "scores": { "science": 2, "people": 2 } },
+        { "id": "c", "text": "Creating work that people admire", "scores": { "creative": 3 } },
+        { "id": "d", "text": "Making a discovery no one had made before", "scores": { "science": 3, "analytical": 1 } },
+        { "id": "e", "text": "Building a company from nothing", "scores": { "leadership": 3 } },
+        { "id": "f", "text": "Designing a structure or machine that lasts", "scores": { "hands-on": 3 } }
+      ]
+    },
+    {
+      "id": "q8",
+      "question": "How comfortable are you with mathematics and statistics?",
+      "category": "Aptitude",
+      "options": [
+        { "id": "a", "text": "Very comfortable, I enjoy it", "scores": { "analytical": 3, "technology": 1 } },
+        { "id": "b", "text": "Comfortable when it has a practical purpose", "scores": { "hands-on": 2, "analytical": 1 } },
+        { "id": "c", "text": "I prefer scientific reasoning over pure numbers", "scores": { "science": 3 } },
+        { "id": "d", "text": "I would rather work with words and ideas", "scores": { "people": 2, "creative": 2 } },
+        { "id": "e", "text": "I like it in a business or money context", "scores": { "leadership": 2, "analytical": 2 } },
+        { "id": "f", "text": "I avoid it where I can", "scores": { "creative": 2, "people": 1 } }
+      ]
+    },
+    {
+      "id": "q9",
+      "question": "Which project would you volunteer for first?",
+      "category": "Interests",
+      "options": [
+        { "id": "a", "text": "Build the team's website or app", "scores": { "technology": 3 } },
+        { "id": "b", "text": "Design the branding and presentation", "scores": { "creative": 3 } },
+        { "id": "c", "text": "Run the research and write the report", "scores": { "analytical": 2, "science": 2 } },
+        { "id": "d", "text": "Coordinate everyone and manage the deadline", "scores": { "leadership": 3 } },
+        { "id": "e", "text": "Present the work and handle questions", "scores": { "people": 3 } },
+        { "id": "f", "text": "Build the physical prototype", "scores": { "hands-on": 3 } }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "What matters most to you in a future job?",
+      "category": "Values",
+      "options": [
+        { "id": "a", "text": "High earning potential", "scores": { "leadership": 2, "analytical": 2 } },
+        { "id": "b", "text": "Making a visible difference to people", "scores": { "people": 3, "science": 1 } },
+        { "id": "c", "text": "Freedom to be creative", "scores": { "creative": 3 } },
+        { "id": "d", "text": "Constantly learning new technology", "scores": { "technology": 3 } },
+        { "id": "e", "text": "Job security and stability", "scores": { "science": 2, "hands-on": 1, "people": 1 } },
+        { "id": "f", "text": "Being in charge of my own decisions", "scores": { "leadership": 3 } }
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "How do you feel about detailed, repetitive precision work?",
+      "category": "Work Style",
+      "options": [
+        { "id": "a", "text": "I am good at it and it does not bother me", "scores": { "science": 2, "analytical": 2 } },
+        { "id": "b", "text": "Fine if I can automate part of it", "scores": { "technology": 3 } },
+        { "id": "c", "text": "I would rather be building something physical", "scores": { "hands-on": 3 } },
+        { "id": "d", "text": "I prefer variety and new ideas each day", "scores": { "creative": 2, "leadership": 2 } },
+        { "id": "e", "text": "I prefer working directly with people", "scores": { "people": 3 } },
+        { "id": "f", "text": "I like precision when accuracy really matters", "scores": { "analytical": 2, "science": 1, "hands-on": 1 } }
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "Ten years from now, how would you describe your ideal role?",
+      "category": "Ambition",
+      "options": [
+        { "id": "a", "text": "A recognised technical expert", "scores": { "technology": 3, "analytical": 1 } },
+        { "id": "b", "text": "Leading a department or company", "scores": { "leadership": 3 } },
+        { "id": "c", "text": "A trusted professional people depend on", "scores": { "people": 2, "science": 2 } },
+        { "id": "d", "text": "Known for the quality of my creative work", "scores": { "creative": 3 } },
+        { "id": "e", "text": "Delivering large practical projects", "scores": { "hands-on": 3 } },
+        { "id": "f", "text": "Advancing knowledge through research", "scores": { "science": 3, "analytical": 1 } }
+      ]
+    }
+  ]
+}

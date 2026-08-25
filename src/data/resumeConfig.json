@@ -1,0 +1,158 @@
+{
+  "templates": [
+    {
+      "id": "classic",
+      "name": "Classic",
+      "layout": "single",
+      "description": "Centred header with ruled section headings. The safest choice for formal applications and government roles.",
+      "best": "Traditional employers, academia",
+      "defaultFont": "lora",
+      "defaultAccent": "#1F3864"
+    },
+    {
+      "id": "modern",
+      "name": "Modern",
+      "layout": "single",
+      "description": "Coloured header band with a clean single column beneath. Reads well on screen and prints cleanly.",
+      "best": "Technology, startups, marketing",
+      "defaultFont": "jakarta",
+      "defaultAccent": "#5B38E8"
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "layout": "sidebar-left",
+      "description": "Contact details, skills and languages sit in a tinted sidebar so the main column stays focused on experience.",
+      "best": "Corporate roles, managers",
+      "defaultFont": "source",
+      "defaultAccent": "#0B2A5B"
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal",
+      "layout": "single",
+      "description": "No colour blocks, generous white space and hairline rules. Maximum readability for screening software.",
+      "best": "ATS screening, any industry",
+      "defaultFont": "inter",
+      "defaultAccent": "#111827"
+    },
+    {
+      "id": "executive",
+      "name": "Executive",
+      "layout": "single",
+      "description": "Large name, boxed section headings and a two-column contact strip. Built for senior profiles.",
+      "best": "Senior and leadership roles",
+      "defaultFont": "merriweather",
+      "defaultAccent": "#7A1F2B"
+    },
+    {
+      "id": "creative",
+      "name": "Creative",
+      "layout": "sidebar-right",
+      "description": "Accent sidebar on the right with a strong name block. Personality without losing structure.",
+      "best": "Design, media, content",
+      "defaultFont": "jakarta",
+      "defaultAccent": "#0EA472"
+    }
+  ],
+  "fonts": [
+    { "id": "jakarta", "name": "Plus Jakarta Sans", "stack": "'Plus Jakarta Sans', system-ui, sans-serif", "type": "Sans" },
+    { "id": "inter", "name": "Inter", "stack": "'Inter', system-ui, sans-serif", "type": "Sans" },
+    { "id": "source", "name": "Source Sans 3", "stack": "'Source Sans 3', system-ui, sans-serif", "type": "Sans" },
+    { "id": "roboto", "name": "Roboto", "stack": "'Roboto', system-ui, sans-serif", "type": "Sans" },
+    { "id": "lora", "name": "Lora", "stack": "'Lora', Georgia, serif", "type": "Serif" },
+    { "id": "merriweather", "name": "Merriweather", "stack": "'Merriweather', Georgia, serif", "type": "Serif" },
+    { "id": "georgia", "name": "Georgia", "stack": "Georgia, 'Times New Roman', serif", "type": "Serif" },
+    { "id": "times", "name": "Times New Roman", "stack": "'Times New Roman', Times, serif", "type": "Serif" },
+    { "id": "arial", "name": "Arial", "stack": "Arial, Helvetica, sans-serif", "type": "Sans" }
+  ],
+  "accents": [
+    "#5B38E8",
+    "#1170F0",
+    "#0B2A5B",
+    "#0EA472",
+    "#7A1F2B",
+    "#B7791F",
+    "#0F9BB4",
+    "#111827"
+  ],
+  "sampleResume": {
+    "profile": {
+      "name": "Ayesha Khan",
+      "title": "Frontend Engineer",
+      "email": "ayesha.khan@example.com",
+      "phone": "+92 300 1234567",
+      "location": "Karachi, Pakistan",
+      "website": "ayeshakhan.dev",
+      "linkedin": "linkedin.com/in/ayeshakhan",
+      "summary": "Frontend engineer with three years building accessible React interfaces for fintech products. Reduced first-paint time by 40% on the flagship dashboard and mentor two junior developers."
+    },
+    "experience": [
+      {
+        "id": "e1",
+        "role": "Frontend Engineer",
+        "company": "Careem",
+        "location": "Karachi",
+        "start": "2023",
+        "end": "",
+        "current": true,
+        "bullets": [
+          "Rebuilt the rider dashboard in React and TypeScript, cutting first contentful paint from 3.1s to 1.9s",
+          "Introduced a shared component library now used by four product teams",
+          "Mentored two junior engineers through their first six months"
+        ]
+      },
+      {
+        "id": "e2",
+        "role": "Junior Web Developer",
+        "company": "Systems Limited",
+        "location": "Lahore",
+        "start": "2021",
+        "end": "2023",
+        "current": false,
+        "bullets": [
+          "Delivered 12 client websites on schedule across retail and education",
+          "Cut CSS bundle size by 35% by removing unused framework code"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": "d1",
+        "degree": "BS Computer Science",
+        "institution": "FAST NUCES",
+        "location": "Karachi",
+        "start": "2017",
+        "end": "2021",
+        "grade": "CGPA 3.6 / 4.0",
+        "notes": "Final year project: an accessibility auditing tool for Urdu-language websites"
+      }
+    ],
+    "skills": [
+      { "id": "s1", "category": "Languages", "items": "JavaScript, TypeScript, HTML, CSS, SQL" },
+      { "id": "s2", "category": "Frameworks", "items": "React, Next.js, Vite, Node.js" },
+      { "id": "s3", "category": "Tools", "items": "Git, Figma, Jest, Playwright, Docker" }
+    ],
+    "projects": [
+      {
+        "id": "p1",
+        "name": "Career Vista",
+        "link": "github.com/ayeshakhan/career-vista",
+        "description": "A frontend-only career guidance platform with an interest quiz, career bank and resource library.",
+        "bullets": ["Built 20 screens in React with no backend, persisting state in localStorage"]
+      }
+    ],
+    "certifications": [
+      { "id": "c1", "name": "Meta Front-End Developer", "issuer": "Coursera", "year": "2023" },
+      { "id": "c2", "name": "AWS Cloud Practitioner", "issuer": "Amazon Web Services", "year": "2022" }
+    ],
+    "languages": [
+      { "id": "l1", "name": "English", "level": "Fluent" },
+      { "id": "l2", "name": "Urdu", "level": "Native" }
+    ],
+    "achievements": [
+      { "id": "a1", "text": "Runner-up, National Hackathon 2022 (team of four, 180 teams)" },
+      { "id": "a2", "text": "Speaker, ReactJS Karachi meetup on rendering performance" }
+    ]
+  }
+}

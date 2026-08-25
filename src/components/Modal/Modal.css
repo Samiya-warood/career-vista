@@ -1,0 +1,83 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(7, 17, 38, 0.58);
+  backdrop-filter: blur(3px);
+  animation: overlayIn .2s var(--ease) both;
+}
+
+@keyframes overlayIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-panel {
+  position: relative;
+  width: 100%;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  background: var(--card);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: 28px;
+  animation: panelIn .26s var(--ease) both;
+}
+
+@keyframes panelIn {
+  from { opacity: 0; transform: translateY(16px) scale(.98); }
+  to { opacity: 1; transform: none; }
+}
+
+.modal-sm { max-width: 420px; }
+.modal-md { max-width: 580px; }
+.modal-lg { max-width: 780px; }
+.modal-xl { max-width: 980px; }
+
+.modal-bare { padding: 0; overflow: hidden; background: var(--navy-dark); }
+.modal-bare .modal-close { color: #fff; background: rgba(255, 255, 255, .16); border-color: transparent; }
+.modal-bare .modal-close:hover { background: rgba(255, 255, 255, .28); color: #fff; }
+.modal-bare .modal-content { padding: 0; }
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  color: var(--text-2);
+  background: var(--card);
+  border: 1px solid var(--border);
+  transition: all .18s var(--ease);
+}
+.modal-close:hover { background: #F1F3F8; color: var(--text); }
+
+.modal-head { padding-right: 44px; margin-bottom: 18px; }
+.modal-title { font-size: 1.3rem; font-weight: 700; }
+.modal-subtitle { margin-top: 5px; font-size: .9rem; }
+
+.modal-foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .modal-overlay { padding: 14px; align-items: flex-end; }
+  .modal-panel { padding: 22px 18px; max-height: calc(100vh - 80px); }
+  .modal-foot { justify-content: stretch; }
+  .modal-foot .btn { flex: 1; }
+}

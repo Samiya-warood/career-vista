@@ -1,0 +1,114 @@
+.career-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 100%;
+}
+
+.career-card-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--blue-light);
+}
+
+.career-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s var(--ease);
+}
+.career-card:hover .career-card-media img { transform: scale(1.045); }
+
+.career-card-demand {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 255, 255, .94);
+  backdrop-filter: blur(4px);
+}
+
+.career-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 17px 18px 18px;
+  flex: 1;
+}
+
+.career-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.career-card h3 { font-size: 1.06rem; font-weight: 700; line-height: 1.32; }
+.career-card h3 a { color: var(--text); }
+.career-card h3 a:hover { color: var(--purple); }
+
+.career-card-desc {
+  font-size: .87rem;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.career-card-skills { display: flex; flex-wrap: wrap; gap: 6px; }
+.career-card-skills li {
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: .73rem;
+  font-weight: 500;
+  color: var(--text-2);
+}
+.career-card-skills .is-more { background: var(--purple-light); border-color: transparent; color: var(--purple-dark); }
+
+.career-card-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 13px 0 3px;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+}
+.career-card-meta dt {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: .72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--text-2);
+  margin-bottom: 3px;
+}
+.career-card-meta dt svg { color: var(--purple); }
+.career-card-meta dd { font-size: .84rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+
+.career-card-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 42px;
+  border-radius: var(--radius);
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--purple);
+  background: var(--purple-light);
+  transition: all .18s var(--ease);
+}
+.career-card-cta:hover { background: var(--purple); color: #fff; }
+.career-card-cta svg { transition: transform .18s var(--ease); }
+.career-card-cta:hover svg { transform: translateX(3px); }
+
+.career-card.is-compact .career-card-media { aspect-ratio: 21 / 9; }
+.career-card.is-compact .career-card-body { padding: 14px 15px 15px; gap: 9px; }
+.career-card.is-compact h3 { font-size: .98rem; }

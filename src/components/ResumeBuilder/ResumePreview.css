@@ -1,0 +1,191 @@
+.rp-page {
+  --rp-accent: #5B38E8;
+  --rp-font: 'Inter', sans-serif;
+  --rp-base: 10.5px;
+  --rp-lh: 1.5;
+  --rp-gap: 16px;
+  --rp-ink: #16181D;
+  --rp-muted: #5A6270;
+
+  width: 100%;
+  background: #fff;
+  color: var(--rp-ink);
+  font-family: var(--rp-font);
+  font-size: var(--rp-base);
+  line-height: var(--rp-lh);
+  box-shadow: 0 10px 40px rgba(11, 23, 54, .14);
+}
+
+.rp-paper-a4 { aspect-ratio: 210 / 297; }
+.rp-paper-letter { aspect-ratio: 216 / 279; }
+
+.rp-page { padding: 3.2em 3.4em; overflow: hidden; }
+
+.rp-page h1, .rp-page h2, .rp-page h3 { color: inherit; letter-spacing: 0; }
+.rp-page p, .rp-page span, .rp-page li { color: inherit; }
+
+/* ---------- header ---------- */
+.rp-header { margin-bottom: var(--rp-gap); }
+.rp-name { font-size: 2.35em; font-weight: 700; line-height: 1.1; }
+.rp-title { font-size: 1.12em; font-weight: 500; color: var(--rp-accent); margin-top: .25em; }
+
+.rp-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35em 1.3em;
+  margin-top: .9em;
+  font-size: .95em;
+  color: var(--rp-muted);
+}
+.rp-contact li { display: flex; align-items: center; gap: .4em; }
+.rp-contact svg { flex-shrink: 0; color: var(--rp-accent); }
+.rp-contact.is-stacked { flex-direction: column; gap: .55em; margin-top: 0; }
+
+/* ---------- sections ---------- */
+.rp-section { margin-bottom: var(--rp-gap); }
+.rp-section:last-child { margin-bottom: 0; }
+
+.rp-section-title {
+  font-size: 1.02em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--rp-accent);
+  margin-bottom: .7em;
+}
+
+.rp-summary { font-size: 1em; }
+.rp-summary p { margin-bottom: .4em; }
+.rp-summary ul { list-style: disc; padding-left: 1.2em; }
+
+.rp-entry { margin-bottom: .95em; }
+.rp-entry:last-child { margin-bottom: 0; }
+
+.rp-entry-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1em;
+}
+.rp-entry-head h3 { font-size: 1.05em; font-weight: 700; }
+.rp-entry-dates { font-size: .9em; color: var(--rp-muted); white-space: nowrap; }
+
+.rp-entry-sub {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1em;
+  font-size: .97em;
+  color: var(--rp-muted);
+  margin-top: .1em;
+}
+.rp-entry-org { font-weight: 600; color: var(--rp-ink); }
+.rp-entry-note { font-size: .95em; color: var(--rp-muted); margin-top: .25em; }
+
+.rp-bullets { list-style: disc; padding-left: 1.15em; margin-top: .4em; }
+.rp-bullets li { margin-bottom: .22em; }
+
+.rp-list { display: flex; flex-direction: column; gap: .3em; }
+.rp-skills { display: flex; flex-direction: column; gap: .35em; }
+.rp-skills strong { font-weight: 700; }
+
+/* ---------- two column layouts ---------- */
+.rp-grid { display: grid; gap: 2.2em; height: 100%; }
+.rp-layout-sidebar-left .rp-grid { grid-template-columns: 32% 1fr; }
+.rp-layout-sidebar-right .rp-grid { grid-template-columns: 1fr 32%; }
+.rp-layout-sidebar-right .rp-side { order: 2; }
+
+.rp-side-inner { display: flex; flex-direction: column; gap: var(--rp-gap); }
+
+/* ---------- template: classic ---------- */
+.rp-tpl-classic .rp-header { text-align: center; padding-bottom: .9em; border-bottom: 2px solid var(--rp-accent); }
+.rp-tpl-classic .rp-contact { justify-content: center; }
+.rp-tpl-classic .rp-name { letter-spacing: .04em; }
+.rp-tpl-classic .rp-section-title {
+  border-bottom: 1px solid #D9DCE3;
+  padding-bottom: .3em;
+}
+
+/* ---------- template: modern ---------- */
+.rp-tpl-modern { padding: 0 0 3.2em; }
+.rp-tpl-modern .rp-header {
+  background: var(--rp-accent);
+  color: #fff;
+  padding: 2.4em 3.4em 1.8em;
+  margin-bottom: 1.8em;
+}
+.rp-tpl-modern .rp-title { color: rgba(255, 255, 255, .88); }
+.rp-tpl-modern .rp-contact { color: rgba(255, 255, 255, .82); }
+.rp-tpl-modern .rp-contact svg { color: rgba(255, 255, 255, .82); }
+.rp-tpl-modern .rp-section { padding: 0 3.4em; }
+.rp-tpl-modern .rp-section-title::after {
+  content: "";
+  display: block;
+  width: 2.4em;
+  height: 2px;
+  margin-top: .35em;
+  background: var(--rp-accent);
+}
+
+/* ---------- template: professional ---------- */
+.rp-tpl-professional { padding: 0; }
+.rp-tpl-professional .rp-side {
+  background: color-mix(in srgb, var(--rp-accent) 8%, white);
+  padding: 2.8em 1.8em;
+}
+.rp-tpl-professional .rp-main { padding: 2.8em 2.6em 2.8em 0; }
+.rp-tpl-professional .rp-grid { gap: 0; }
+.rp-tpl-professional .rp-header { border-bottom: 1px solid #E2E5EB; padding-bottom: .9em; }
+.rp-tpl-professional .rp-side .rp-section-title { font-size: .95em; }
+
+/* ---------- template: minimal ---------- */
+.rp-tpl-minimal { --rp-accent: #111827; }
+.rp-tpl-minimal .rp-title { color: var(--rp-muted); }
+.rp-tpl-minimal .rp-section-title {
+  color: var(--rp-ink);
+  font-size: .92em;
+  letter-spacing: .14em;
+  border-bottom: 1px solid #E4E6EB;
+  padding-bottom: .35em;
+}
+.rp-tpl-minimal .rp-contact svg { color: var(--rp-muted); }
+.rp-tpl-minimal .rp-header { padding-bottom: .6em; }
+
+/* ---------- template: executive ---------- */
+.rp-tpl-executive .rp-name { font-size: 2.7em; letter-spacing: -.01em; }
+.rp-tpl-executive .rp-header {
+  border-bottom: 3px double var(--rp-accent);
+  padding-bottom: 1em;
+}
+.rp-tpl-executive .rp-section-title {
+  display: inline-block;
+  background: color-mix(in srgb, var(--rp-accent) 10%, white);
+  border-left: 3px solid var(--rp-accent);
+  padding: .28em .7em;
+}
+
+/* ---------- template: creative ---------- */
+.rp-tpl-creative { padding: 0; }
+.rp-tpl-creative .rp-side {
+  background: var(--rp-accent);
+  color: #fff;
+  padding: 2.8em 1.8em;
+}
+.rp-tpl-creative .rp-side .rp-section-title { color: rgba(255, 255, 255, .9); }
+.rp-tpl-creative .rp-side .rp-entry-org,
+.rp-tpl-creative .rp-side strong { color: #fff; }
+.rp-tpl-creative .rp-side .rp-contact,
+.rp-tpl-creative .rp-side li,
+.rp-tpl-creative .rp-side span { color: rgba(255, 255, 255, .92); }
+.rp-tpl-creative .rp-side .rp-contact svg { color: rgba(255, 255, 255, .8); }
+.rp-tpl-creative .rp-main { padding: 2.8em 0 2.8em 2.6em; }
+.rp-tpl-creative .rp-grid { gap: 0; }
+.rp-tpl-creative .rp-name { font-size: 2.5em; }
+
+/* ---------- print ---------- */
+/* Printing is handled by the portal in ResumeBuilder: the resume is rendered
+   again as a direct child of <body>, so nothing has to be un-positioned here. */
+@media print {
+  .rp-entry, .rp-section { break-inside: avoid; page-break-inside: avoid; }
+  .rp-section-title { break-after: avoid; page-break-after: avoid; }
+}

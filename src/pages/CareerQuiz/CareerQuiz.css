@@ -1,0 +1,60 @@
+.container-narrow { max-width: 880px; }
+
+.career-quiz-head { text-align: center; align-items: center; }
+.career-quiz-head .eyebrow { align-self: center; }
+.career-quiz-head p { margin: 0 auto; }
+
+.career-quiz-previous { margin-bottom: 20px; }
+.career-quiz-previous a { font-weight: 600; }
+
+.career-quiz-card {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding: 30px 32px;
+}
+
+.career-quiz-question { min-height: 260px; }
+
+.career-quiz-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.career-quiz-restart {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--text-2);
+  transition: color .16s var(--ease);
+}
+.career-quiz-restart:hover:not(:disabled) { color: var(--purple); }
+.career-quiz-restart:disabled { opacity: .4; cursor: not-allowed; }
+
+.career-quiz-hint {
+  text-align: center;
+  font-size: .82rem;
+  color: var(--text-2);
+  margin-top: -14px;
+}
+
+.career-quiz-note {
+  text-align: center;
+  font-size: .8rem;
+  color: var(--text-2);
+  margin-top: 18px;
+}
+
+@media (max-width: 620px) {
+  .career-quiz-card { padding: 22px 18px; gap: 20px; }
+  .career-quiz-question { min-height: 0; }
+  .career-quiz-nav { flex-wrap: wrap; }
+  .career-quiz-nav .btn { flex: 1; min-width: 130px; }
+  .career-quiz-restart { order: 3; width: 100%; justify-content: center; padding-top: 6px; }
+}

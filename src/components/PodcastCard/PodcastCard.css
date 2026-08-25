@@ -1,0 +1,82 @@
+.podcast-card {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 20px;
+  height: 100%;
+}
+
+.podcast-card.is-playing { border-color: var(--purple); box-shadow: 0 0 0 1px var(--purple); }
+
+.podcast-card-head { display: flex; align-items: flex-start; gap: 13px; }
+
+.podcast-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--purple-light), var(--blue-light));
+  color: var(--purple);
+  flex-shrink: 0;
+}
+.podcast-card.is-playing .podcast-card-icon { background: var(--purple); color: #fff; }
+
+.podcast-card-titles { flex: 1; min-width: 0; }
+.podcast-card-episode {
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--text-2);
+}
+.podcast-card h3 { font-size: 1rem; font-weight: 700; line-height: 1.36; margin-top: 3px; }
+
+.podcast-card > p {
+  font-size: .87rem;
+  line-height: 1.62;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.podcast-card-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.podcast-card-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.podcast-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+}
+
+.podcast-card-host { font-size: .78rem; color: var(--text-2); font-weight: 500; }
+
+.podcast-card-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 16px;
+  border-radius: var(--radius);
+  background: var(--purple-light);
+  color: var(--purple);
+  font-size: .85rem;
+  font-weight: 600;
+  transition: all .18s var(--ease);
+}
+.podcast-card-play:hover { background: var(--purple); color: #fff; }
+.podcast-card-play.is-playing { background: var(--purple); color: #fff; }

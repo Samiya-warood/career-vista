@@ -1,0 +1,72 @@
+[
+  {
+    "id": "information-technology",
+    "name": "Information Technology",
+    "icon": "Cpu",
+    "description": "Software, data, cloud, artificial intelligence and cyber security.",
+    "accent": "#5B38E8"
+  },
+  {
+    "id": "business-management",
+    "name": "Business & Management",
+    "icon": "Briefcase",
+    "description": "Strategy, marketing, operations, product and people leadership.",
+    "accent": "#4C8DFF"
+  },
+  {
+    "id": "engineering",
+    "name": "Engineering",
+    "icon": "Cog",
+    "description": "Civil, mechanical, electrical and industrial engineering paths.",
+    "accent": "#0EA472"
+  },
+  {
+    "id": "medical-healthcare",
+    "name": "Medical & Healthcare",
+    "icon": "Stethoscope",
+    "description": "Medicine, nursing, pharmacy and allied health professions.",
+    "accent": "#E0567B"
+  },
+  {
+    "id": "design-media",
+    "name": "Design & Media",
+    "icon": "Palette",
+    "description": "Product design, visual design, architecture, writing and media.",
+    "accent": "#7047FF"
+  },
+  {
+    "id": "law-government",
+    "name": "Law & Government",
+    "icon": "Scale",
+    "description": "Legal practice, public policy, administration and civil service.",
+    "accent": "#B7791F"
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "icon": "GraduationCap",
+    "description": "Teaching, curriculum design, tutoring and academic leadership.",
+    "accent": "#2563C9"
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "icon": "FlaskConical",
+    "description": "Research, laboratory science, biotechnology and discovery.",
+    "accent": "#0F9BB4"
+  },
+  {
+    "id": "agriculture",
+    "name": "Agriculture",
+    "icon": "Sprout",
+    "description": "Crop science, soil health, food technology and agribusiness.",
+    "accent": "#4E9A2E"
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "icon": "TrendingUp",
+    "description": "Accounting, audit, banking, investment and financial advisory.",
+    "accent": "#0B1736"
+  }
+]

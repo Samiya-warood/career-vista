@@ -1,0 +1,112 @@
+[
+  {
+    "id": "p1",
+    "episode": 1,
+    "title": "Choosing a Career Path Without Guessing",
+    "description": "How to move from a vague feeling about your future to a shortlist you can actually test.",
+    "duration": "28:15",
+    "category": "Career Advice",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/gBt-qwaj77Y",
+    "sourceUrl": "https://www.youtube.com/watch?v=gBt-qwaj77Y"
+  },
+  {
+    "id": "p2",
+    "episode": 2,
+    "title": "When You Feel Behind Everyone Else",
+    "description": "On comparison, late starts and why the timeline in your head is usually wrong.",
+    "duration": "22:40",
+    "category": "Motivation",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/QNQP8peOSyE",
+    "sourceUrl": "https://www.youtube.com/watch?v=QNQP8peOSyE"
+  },
+  {
+    "id": "p3",
+    "episode": 3,
+    "title": "A Therapist on Career Anxiety",
+    "description": "Why career decisions feel so heavy, and a calmer framework for making them.",
+    "duration": "31:12",
+    "category": "Motivation",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/MNbcaD4YUxI",
+    "sourceUrl": "https://www.youtube.com/watch?v=MNbcaD4YUxI"
+  },
+  {
+    "id": "p4",
+    "episode": 4,
+    "title": "The Realistic Data Science Roadmap",
+    "description": "Skills, projects, CV and interviews from zero to a first data role, without the hype.",
+    "duration": "38:05",
+    "category": "Career Journeys",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/uakGF0DP-mk",
+    "sourceUrl": "https://www.youtube.com/watch?v=uakGF0DP-mk"
+  },
+  {
+    "id": "p5",
+    "episode": 5,
+    "title": "Six Months Into Cyber Security",
+    "description": "What a focused half-year plan looks like if you are starting security from nothing.",
+    "duration": "26:33",
+    "category": "Skills",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/4gr5m1xz0Ds",
+    "sourceUrl": "https://www.youtube.com/watch?v=4gr5m1xz0Ds"
+  },
+  {
+    "id": "p6",
+    "episode": 6,
+    "title": "Breaking Into Design Today",
+    "description": "How the route into product design has changed, and what still works in a crowded field.",
+    "duration": "24:18",
+    "category": "Career Journeys",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/Y02HlIIAg4Q",
+    "sourceUrl": "https://www.youtube.com/watch?v=Y02HlIIAg4Q"
+  },
+  {
+    "id": "p7",
+    "episode": 7,
+    "title": "The Five Soft Skills That Get You Promoted",
+    "description": "The workplace skills that decide who moves up, explained with real situations.",
+    "duration": "19:52",
+    "category": "Skills",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/enWGGXONAkY",
+    "sourceUrl": "https://www.youtube.com/watch?v=enWGGXONAkY"
+  },
+  {
+    "id": "p8",
+    "episode": 8,
+    "title": "Mastering Communication at Work",
+    "description": "Ten communication habits that quietly separate strong professionals from the rest.",
+    "duration": "29:07",
+    "category": "Skills",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/BIlsiLriX5k",
+    "sourceUrl": "https://www.youtube.com/watch?v=BIlsiLriX5k"
+  },
+  {
+    "id": "p9",
+    "episode": 9,
+    "title": "Planning the Next Five Years",
+    "description": "A structured way to think about where you want to be, and what to do this month about it.",
+    "duration": "33:41",
+    "category": "Career Advice",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/VSW8ijYtsVY",
+    "sourceUrl": "https://www.youtube.com/watch?v=VSW8ijYtsVY"
+  },
+  {
+    "id": "p10",
+    "episode": 10,
+    "title": "Reskilling Before 2030",
+    "description": "Which skills are going stale, which are rising, and how to pivot without starting over.",
+    "duration": "21:26",
+    "category": "Industry Trends",
+    "host": "Career Vista Sessions",
+    "audioUrl": "https://www.youtube.com/embed/_63owtmPVOM",
+    "sourceUrl": "https://www.youtube.com/watch?v=_63owtmPVOM"
+  }
+]

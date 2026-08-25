@@ -1,0 +1,14 @@
+.podcasts-filters { margin-bottom: 26px; }
+
+.podcast-player { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+
+.podcast-player-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #000;
+}
+.podcast-player-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+.podcast-player p { font-size: .92rem; line-height: 1.72; }

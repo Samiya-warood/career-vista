@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Bilal Ahmed">
+  <defs>
+    <linearGradient id="a1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#619bff"/>
+      <stop offset="1" stop-color="#3768be"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#a1)"/>
+  <circle cx="52" cy="200" r="80" fill="#ffffff" opacity="0.09"/>
+  <circle cx="198" cy="44" r="62" fill="#ffffff" opacity="0.1"/>
+  <circle cx="120" cy="98" r="34" fill="#ffffff" opacity="0.92"/>
+  <path d="M120 142c-36 0-62 24-66 56h132c-4-32-30-56-66-56z" fill="#ffffff" opacity="0.92"/>
+</svg>

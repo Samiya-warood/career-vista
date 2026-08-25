@@ -1,0 +1,622 @@
+[
+  {
+    "id": "r1",
+    "title": "The Complete Career Planning Guide",
+    "description": "A structured framework for going from unsure to a decided, evidence-backed career direction.",
+    "type": "Guide",
+    "category": "Career Planning",
+    "file": "complete-career-planning-guide.txt",
+    "size": "12 KB",
+    "readTime": "9 min read",
+    "accent": "#5B38E8",
+    "body": [
+      {
+        "heading": "Start with evidence, not opinion",
+        "text": "Most people pick a career from a single conversation or a salary figure they heard once. A better starting point is a written record of what you already know about yourself: subjects you do well in without forcing it, tasks other people ask you for help with, and the parts of school or work you actively avoid."
+      },
+      {
+        "heading": "Build a shortlist of five",
+        "text": "Five is small enough to research properly and wide enough to protect you from a single bad assumption. For each option write down the entry qualification, the realistic starting salary, the daily tasks and one person you could ask about it."
+      },
+      {
+        "heading": "Test before you commit",
+        "points": [
+          "Watch a full day-in-the-life video for each shortlisted career",
+          "Do one short project or free course connected to it",
+          "Speak to someone already doing the job, even briefly",
+          "Note honestly which options you kept thinking about afterwards"
+        ]
+      },
+      {
+        "heading": "Decide, then review",
+        "text": "Set a decision date and commit to the strongest option. Put a review date twelve months later. A career decision is a direction rather than a life sentence, and reviewing it deliberately is far better than drifting."
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "title": "CV Writing Handbook for Freshers",
+    "description": "Everything a first-time applicant needs to produce a one-page CV that survives screening.",
+    "type": "eBook",
+    "category": "CV & Resume",
+    "file": "cv-writing-handbook.txt",
+    "size": "18 KB",
+    "readTime": "12 min read",
+    "accent": "#7047FF",
+    "body": [
+      {
+        "heading": "One page, always",
+        "text": "With no professional experience there is nothing that justifies a second page. Recruiters spend seconds on a first pass, and a dense two-page CV from a fresher reads as poor judgement rather than thoroughness."
+      },
+      {
+        "heading": "The order that works",
+        "points": [
+          "Name and contact details, plus one link that proves something",
+          "A two-line profile naming the role you are applying for",
+          "Education with degree, institution, year and grade",
+          "Projects, described by what you built and what it achieved",
+          "Skills, split into technical and professional",
+          "Certifications, internships and activities"
+        ]
+      },
+      {
+        "heading": "Write results, not duties",
+        "text": "Replace responsible for managing the social media page with grew the society page from 200 to 1,400 followers in four months. Numbers make a claim checkable, and checkable claims are the ones that get read."
+      },
+      {
+        "heading": "Before you send",
+        "points": [
+          "Export as PDF with a filename containing your name",
+          "Re-read every bullet for spelling and tense consistency",
+          "Match the wording of the job advertisement where it is honest to do so",
+          "Ask one other person to read it cold"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "title": "Interview Preparation Checklist",
+    "description": "A printable checklist covering the week before, the day before and the hour before an interview.",
+    "type": "Checklist",
+    "category": "Interview",
+    "file": "interview-preparation-checklist.txt",
+    "size": "6 KB",
+    "readTime": "4 min read",
+    "accent": "#0EA472",
+    "body": [
+      {
+        "heading": "One week before",
+        "points": [
+          "Research the company, its product and its recent news",
+          "Re-read the job description and list the skills it names",
+          "Prepare a story for each named skill using situation, action, result",
+          "Prepare three questions of your own to ask at the end"
+        ]
+      },
+      {
+        "heading": "The day before",
+        "points": [
+          "Practise your two-minute introduction out loud, twice",
+          "Confirm the location, timing and the interviewer's name",
+          "Prepare clothes, printed CV copies and identification",
+          "Test camera, microphone and internet if the interview is online"
+        ]
+      },
+      {
+        "heading": "One hour before",
+        "points": [
+          "Arrive or log in ten minutes early",
+          "Re-read your own CV so nothing on it surprises you",
+          "Silence your phone",
+          "Slow your breathing before you enter the room"
+        ]
+      },
+      {
+        "heading": "Afterwards",
+        "points": [
+          "Send a short thank-you message within twenty-four hours",
+          "Write down every question you were asked",
+          "Note the one answer you would change and fix it for next time"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "title": "How to Choose Between Science, Commerce and Arts",
+    "description": "A decision guide for students choosing a stream after matriculation.",
+    "type": "Article",
+    "category": "Education Paths",
+    "file": "choosing-your-stream.txt",
+    "size": "9 KB",
+    "readTime": "7 min read",
+    "accent": "#4C8DFF",
+    "body": [
+      {
+        "heading": "The choice is narrower than it feels",
+        "text": "A stream sets which degrees are easy to reach, not which life you will have. Pre-Medical opens medicine and biological sciences, Pre-Engineering opens engineering and physical sciences, ICS opens computing, ICom opens business and finance, and FA keeps law, media and social sciences open."
+      },
+      {
+        "heading": "Ask three questions",
+        "points": [
+          "Which subjects do I understand without extra tuition?",
+          "Which degrees am I genuinely considering in four years?",
+          "Would I still choose this if no one else had an opinion?"
+        ]
+      },
+      {
+        "heading": "Common mistakes",
+        "text": "Choosing Pre-Medical because it sounds most respected, choosing Pre-Engineering while disliking physics, and choosing whatever your closest friend chose. Each of these costs two years that are difficult to recover."
+      },
+      {
+        "heading": "If you are still unsure",
+        "text": "ICS and Pre-Engineering keep the widest range of technical options open, and FA or ICom keep the widest range of business and social options open. Use the Stream Selector on Career Vista to compare all six side by side."
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "title": "LinkedIn Profile Optimisation Guide",
+    "description": "How to turn an empty profile into one that recruiters actually find and open.",
+    "type": "Guide",
+    "category": "Job Search",
+    "file": "linkedin-optimisation-guide.txt",
+    "size": "11 KB",
+    "readTime": "8 min read",
+    "accent": "#2563C9",
+    "body": [
+      {
+        "heading": "The headline does the work",
+        "text": "Your headline appears in every search result. Student is invisible. Computer Science student, building React and Node projects, seeking a 2026 internship tells a recruiter in one line whether to click."
+      },
+      {
+        "heading": "Fill the About section properly",
+        "points": [
+          "Three short paragraphs, written in first person",
+          "What you study, what you can already do, what you are looking for",
+          "Name the technologies or methods you want to be found for",
+          "End with how to contact you"
+        ]
+      },
+      {
+        "heading": "Experience is not only jobs",
+        "text": "University projects, society roles, volunteering and freelance work all belong here. Describe each one in two lines with a concrete outcome."
+      },
+      {
+        "heading": "Stay visible",
+        "text": "Post or comment thoughtfully once a week in your field. Consistent small activity outperforms occasional long posts, and it puts your name in front of the right people repeatedly."
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "title": "Scholarship and Financial Aid Handbook",
+    "description": "Where to look for funding, what applications need, and how to plan the timeline.",
+    "type": "eBook",
+    "category": "Admission",
+    "file": "scholarship-handbook.txt",
+    "size": "16 KB",
+    "readTime": "11 min read",
+    "accent": "#B7791F",
+    "body": [
+      {
+        "heading": "Start eighteen months out",
+        "text": "The best-funded scholarships close long before the academic year begins. Build a calendar of deadlines the year before you intend to start, and work backwards from each one."
+      },
+      {
+        "heading": "What almost every application needs",
+        "points": [
+          "Academic transcripts and verified certificates",
+          "A personal statement of 500 to 1,000 words",
+          "Two academic or professional references",
+          "Proof of financial need where the award is need-based",
+          "A language test score for international study"
+        ]
+      },
+      {
+        "heading": "Writing the personal statement",
+        "text": "Answer three things plainly: what you want to study, why this specific programme, and what you intend to do afterwards. Committees read hundreds of these, and the specific, honest ones stand out from the ambitious but vague ones."
+      },
+      {
+        "heading": "Apply widely",
+        "text": "Treat scholarships as a numbers exercise. Ten well-targeted applications beat two perfect ones, because outcomes depend heavily on the applicant pool you happen to land in."
+      }
+    ]
+  },
+  {
+    "id": "r7",
+    "title": "Skills Every Employer Looks For",
+    "description": "The transferable skills that appear in almost every job advertisement, and how to prove you have them.",
+    "type": "Article",
+    "category": "Skills",
+    "file": "employer-skills.txt",
+    "size": "8 KB",
+    "readTime": "6 min read",
+    "accent": "#0F9BB4",
+    "body": [
+      {
+        "heading": "The recurring six",
+        "points": [
+          "Clear written and spoken communication",
+          "Working reliably inside a team",
+          "Solving problems without needing every step supplied",
+          "Managing your own time against deadlines",
+          "Adapting when requirements change",
+          "Basic data literacy in any field"
+        ]
+      },
+      {
+        "heading": "Proof beats claims",
+        "text": "Everyone writes good communication skills on a CV. Almost nobody writes presented a final year project to a panel of forty people and answered questions for fifteen minutes. The second one is believable."
+      },
+      {
+        "heading": "Where to build them",
+        "text": "Student societies, group projects, part-time work, volunteering and freelance jobs all produce usable evidence. What matters is that you can describe a specific situation, what you did, and what changed as a result."
+      }
+    ]
+  },
+  {
+    "id": "r8",
+    "title": "Study Abroad Application Roadmap",
+    "description": "A month-by-month plan for applying to universities outside the country.",
+    "type": "Guide",
+    "category": "Admission",
+    "file": "study-abroad-roadmap.txt",
+    "size": "14 KB",
+    "readTime": "10 min read",
+    "accent": "#E0567B",
+    "body": [
+      {
+        "heading": "Months 18 to 12 before",
+        "points": [
+          "Shortlist countries based on cost, language and work rights after study",
+          "Shortlist eight to twelve universities across ambitious and safe options",
+          "Begin language test preparation"
+        ]
+      },
+      {
+        "heading": "Months 12 to 8 before",
+        "points": [
+          "Sit IELTS, TOEFL, GRE or GMAT as required",
+          "Request transcripts and reference letters early",
+          "Draft the statement of purpose and revise it at least four times"
+        ]
+      },
+      {
+        "heading": "Months 8 to 4 before",
+        "points": [
+          "Submit applications ahead of each deadline",
+          "Apply for every scholarship you qualify for",
+          "Prepare financial documents for the visa application"
+        ]
+      },
+      {
+        "heading": "Months 4 to 0",
+        "points": [
+          "Accept an offer and pay the deposit",
+          "Apply for the student visa immediately",
+          "Arrange accommodation, insurance and travel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r9",
+    "title": "First 90 Days in a New Job",
+    "description": "What to prioritise in the first three months so your probation goes well.",
+    "type": "Article",
+    "category": "Career Growth",
+    "file": "first-90-days.txt",
+    "size": "9 KB",
+    "readTime": "7 min read",
+    "accent": "#5B38E8",
+    "body": [
+      {
+        "heading": "Days 1 to 30: listen",
+        "text": "Learn the systems, the vocabulary and who actually makes decisions. Ask more questions in the first month than you think is comfortable, because the window where questions are expected closes quickly."
+      },
+      {
+        "heading": "Days 31 to 60: contribute",
+        "text": "Take full ownership of something small and finish it well. A reliably completed small task builds more trust than an ambitious one you need help to rescue."
+      },
+      {
+        "heading": "Days 61 to 90: improve",
+        "points": [
+          "Suggest one improvement to a process you now understand",
+          "Ask your manager directly for feedback rather than waiting for review season",
+          "Write down what you have learned so it is visible at your probation meeting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r10",
+    "title": "Freelancing Starter Kit for Students",
+    "description": "How to earn from a skill while studying, without harming your degree.",
+    "type": "Guide",
+    "category": "Career Growth",
+    "file": "freelancing-starter-kit.txt",
+    "size": "13 KB",
+    "readTime": "9 min read",
+    "accent": "#0EA472",
+    "body": [
+      {
+        "heading": "Pick one sellable skill",
+        "text": "Clients buy narrow, well-defined outcomes. Logo design, WordPress setup, video editing and technical writing all sell far better than general design or general development."
+      },
+      {
+        "heading": "Build proof before you bid",
+        "points": [
+          "Complete three self-directed projects to portfolio standard",
+          "Write a short case study for each explaining the brief and the result",
+          "Set up a simple portfolio page you can link in one click"
+        ]
+      },
+      {
+        "heading": "Protect your studies",
+        "text": "Cap your hours before you accept work, not after. Two well-delivered projects a month is a sustainable start; overcommitting in the first term is the most common reason students quit freelancing entirely."
+      },
+      {
+        "heading": "Get paid properly",
+        "points": [
+          "Agree scope, deadline and price in writing before starting",
+          "Take a deposit for anything substantial",
+          "Keep a record of every payment for tax purposes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r11",
+    "title": "Common CV Mistakes Checklist",
+    "description": "Twenty errors that get CVs rejected, in a form you can check line by line.",
+    "type": "Checklist",
+    "category": "CV & Resume",
+    "file": "cv-mistakes-checklist.txt",
+    "size": "5 KB",
+    "readTime": "4 min read",
+    "accent": "#D0342C",
+    "body": [
+      {
+        "heading": "Content mistakes",
+        "points": [
+          "No target role stated anywhere on the page",
+          "Duties listed instead of results",
+          "Objective statements about what you want rather than what you offer",
+          "Irrelevant school achievements crowding out real work",
+          "Skills listed with invented percentage bars"
+        ]
+      },
+      {
+        "heading": "Format mistakes",
+        "points": [
+          "More than one page with no professional experience",
+          "Decorative fonts or more than two typefaces",
+          "Photos, tables or columns that break automated screening",
+          "Sent as a Word file rather than a PDF",
+          "A filename like final-final-cv2"
+        ]
+      },
+      {
+        "heading": "Detail mistakes",
+        "points": [
+          "Spelling errors, especially in the company name",
+          "An unprofessional email address",
+          "Dead or missing portfolio links",
+          "Inconsistent date formats",
+          "No contact number"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r12",
+    "title": "Understanding Salary and Negotiation",
+    "description": "How pay is actually set, and how to discuss it without damaging an offer.",
+    "type": "Article",
+    "category": "Career Growth",
+    "file": "salary-negotiation.txt",
+    "size": "10 KB",
+    "readTime": "8 min read",
+    "accent": "#0B1736",
+    "body": [
+      {
+        "heading": "Know the band before you talk",
+        "text": "Every role sits in a range set before you applied. Research that range through job boards, alumni and industry salary surveys so your number is informed rather than hopeful."
+      },
+      {
+        "heading": "Let them go first when you can",
+        "text": "If asked for expectations early, respond with a researched range and note that you are flexible for the right role. Giving a single low number is the most common way candidates cost themselves money."
+      },
+      {
+        "heading": "Negotiate the whole package",
+        "points": [
+          "Base salary",
+          "Annual increment and review timing",
+          "Health cover and provident fund",
+          "Learning budget and certification support",
+          "Remote or flexible working days"
+        ]
+      },
+      {
+        "heading": "Stay easy to work with",
+        "text": "One polite, well-reasoned counter is normal and expected. Repeated rounds of pressure over small amounts damage the relationship before your first day."
+      }
+    ]
+  },
+  {
+    "id": "r13",
+    "title": "Choosing the Right University Degree",
+    "description": "How to compare programmes on the factors that actually affect your outcome.",
+    "type": "Guide",
+    "category": "Education Paths",
+    "file": "choosing-a-degree.txt",
+    "size": "12 KB",
+    "readTime": "9 min read",
+    "accent": "#7047FF",
+    "body": [
+      {
+        "heading": "Compare curricula, not brochures",
+        "text": "Download the full course outline for each programme you are considering. Two degrees with identical names can differ enormously in how much practical work, mathematics or project time they contain."
+      },
+      {
+        "heading": "What matters most",
+        "points": [
+          "Accreditation by the relevant professional council",
+          "Where graduates from the last two batches actually work",
+          "Availability of internships and industry links",
+          "Total cost including living expenses",
+          "Teaching quality relative to institutional reputation"
+        ]
+      },
+      {
+        "heading": "The reputation trap",
+        "text": "A well-known university with a weak department in your subject is usually worse than a lesser-known university with a strong one. Judge the department you will study in, not the name on the gate."
+      }
+    ]
+  },
+  {
+    "id": "r14",
+    "title": "Time Management for Students",
+    "description": "A practical system for keeping up with study, work and everything else.",
+    "type": "Article",
+    "category": "Skills",
+    "file": "time-management.txt",
+    "size": "7 KB",
+    "readTime": "6 min read",
+    "accent": "#4E9A2E",
+    "body": [
+      {
+        "heading": "Plan the week, not the day",
+        "text": "Daily plans collapse the first time something runs over. A weekly plan absorbs disruption because you can move a block from Tuesday to Thursday without abandoning the whole system."
+      },
+      {
+        "heading": "Protect two deep blocks",
+        "text": "Two uninterrupted two-hour blocks per week for your hardest subject will outperform ten scattered half-hours. Schedule them at the time of day you actually think clearly."
+      },
+      {
+        "heading": "Rules that hold up",
+        "points": [
+          "Anything under two minutes, do immediately",
+          "Write down every deadline the day you hear it",
+          "Study away from your phone, not merely with it face down",
+          "Review notes within twenty-four hours of the lecture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r15",
+    "title": "Career Guidance Webinar: Life After Graduation",
+    "description": "A recorded session on planning the transition from university into full-time work.",
+    "type": "Webinar",
+    "category": "Career Planning",
+    "file": "life-after-graduation.txt",
+    "size": "Streaming",
+    "readTime": "31 min watch",
+    "accent": "#2563C9",
+    "videoUrl": "https://www.youtube.com/embed/MqxyQA1XFeY",
+    "body": [
+      {
+        "heading": "What this session covers",
+        "points": [
+          "Turning a degree into a job search strategy",
+          "Building experience when every posting asks for experience",
+          "Writing applications that get responses",
+          "Handling the first year of full-time work"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r16",
+    "title": "Video: How to Build a Strong CV",
+    "description": "Five rules for a CV that survives the first screening, explained step by step.",
+    "type": "Video",
+    "category": "CV & Resume",
+    "file": "strong-cv-video-notes.txt",
+    "size": "Streaming",
+    "readTime": "12 min watch",
+    "accent": "#5B38E8",
+    "videoUrl": "https://www.youtube.com/embed/3agP4x8LYFM",
+    "body": [
+      {
+        "heading": "Key points from the video",
+        "points": [
+          "Tailor the CV to the specific advertisement",
+          "Lead with a short, targeted professional profile",
+          "Quantify achievements wherever a number exists",
+          "Keep formatting simple enough for automated screening",
+          "Proofread as a separate task from writing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r17",
+    "title": "Video: Interview Body Language Tips",
+    "description": "Six habits that make you read as confident and prepared before you speak.",
+    "type": "Video",
+    "category": "Interview",
+    "file": "body-language-video-notes.txt",
+    "size": "Streaming",
+    "readTime": "9 min watch",
+    "accent": "#0EA472",
+    "videoUrl": "https://www.youtube.com/embed/t3ILREyQRh4",
+    "body": [
+      {
+        "heading": "Key points from the video",
+        "points": [
+          "Enter with an upright, unhurried posture",
+          "Offer a firm handshake and hold eye contact briefly",
+          "Keep hands visible and still on the table",
+          "Sit back fully rather than perching forward",
+          "Nod and pause before answering rather than rushing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r18",
+    "title": "Emerging Careers and Future Skills Report",
+    "description": "Which roles and skills are expected to grow, and which are declining fastest.",
+    "type": "eBook",
+    "category": "Industry Trends",
+    "file": "future-skills-report.txt",
+    "size": "21 KB",
+    "readTime": "14 min read",
+    "accent": "#0F9BB4",
+    "body": [
+      {
+        "heading": "Roles growing fastest",
+        "points": [
+          "Artificial intelligence and machine learning specialists",
+          "Data analysts and data engineers",
+          "Cyber security and information security analysts",
+          "Renewable energy and sustainability engineers",
+          "Healthcare and allied health professionals",
+          "Digital product and experience designers"
+        ]
+      },
+      {
+        "heading": "Roles declining",
+        "text": "Routine clerical work, manual data entry, basic bookkeeping and repetitive customer service are all shrinking as automation improves. The skills inside them are still useful, but they no longer support a whole role."
+      },
+      {
+        "heading": "Skills that transfer across all of it",
+        "points": [
+          "Working effectively alongside AI tools",
+          "Analytical thinking with real data",
+          "Adaptability and continuous learning",
+          "Clear communication across teams",
+          "Judgement about ethics and risk"
+        ]
+      },
+      {
+        "heading": "What to do with this",
+        "text": "You do not need to chase whichever field is currently loudest. Pick a direction that suits you, then deliberately layer two or three of the transferable skills above onto it. That combination is what stays valuable when a specific technology goes out of fashion."
+      }
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  line-height: 1.1;
+}
+
+.logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  transition: transform .25s var(--ease);
+
+  --lm-navy: #0B2A5B;
+  --lm-blue: #1170F0;
+  --lm-paper: #FFFFFF;
+}
+
+.logo:hover .logo-mark { transform: translateY(-1px) scale(1.04); }
+
+.logo-light .logo-mark {
+  --lm-navy: #FFFFFF;
+  --lm-blue: #6FA8FF;
+  --lm-paper: #12224B;
+}
+
+.logo-text { display: flex; flex-direction: column; gap: 2px; }
+
+.logo-name {
+  font-weight: 800;
+  font-size: 1.16rem;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+.logo-mark svg { width: 100%; height: 100%; }
+
+.logo-size-sm .logo-mark { width: 28px; height: 28px; }
+.logo-size-lg .logo-mark { width: 46px; height: 46px; }
+.logo-size-xl .logo-mark { width: 78px; height: 78px; }
+
+.logo-size-sm .logo-name { font-size: 1rem; }
+.logo-size-lg .logo-name { font-size: 1.5rem; letter-spacing: -0.035em; }
+.logo-size-xl .logo-name { font-size: 2.1rem; }
+
+.logo-stacked {
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+.logo-stacked .logo-text { align-items: center; }
+
+.logo-dark .logo-name { color: var(--navy); }
+.logo-dark .logo-name-accent { color: #1170F0; }
+
+.logo-light .logo-name { color: #fff; }
+.logo-light .logo-name-accent { color: #6FA8FF; }
+
+.logo-tagline {
+  font-size: .68rem;
+  font-weight: 500;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+
+.logo-dark .logo-tagline { color: var(--text-2); }
+.logo-light .logo-tagline { color: rgba(255, 255, 255, .62); }
+
+@media (max-width: 380px) {
+  .logo-name { font-size: 1rem; }
+}

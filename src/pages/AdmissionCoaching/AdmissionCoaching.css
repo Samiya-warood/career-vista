@@ -1,0 +1,96 @@
+.admission-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 44px;
+}
+
+.admission-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 26px 22px;
+}
+.admission-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--purple-light), var(--blue-light));
+  color: var(--purple);
+}
+.admission-card h2 { font-size: 1.08rem; font-weight: 700; }
+.admission-card p { font-size: .87rem; line-height: 1.66; flex: 1; }
+.admission-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 15px;
+  border-radius: var(--radius);
+  background: var(--purple-light);
+  color: var(--purple);
+  font-size: .85rem;
+  font-weight: 600;
+  transition: all .18s var(--ease);
+}
+.admission-card-cta:hover { background: var(--purple); color: #fff; }
+.admission-card-cta svg { transition: transform .18s var(--ease); }
+.admission-card-cta:hover svg { transform: translateX(3px); }
+
+.admission-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.admission-section { padding: 26px 26px; }
+.admission-section header { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
+.admission-section-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: var(--blue-light);
+  color: #2563C9;
+  flex-shrink: 0;
+}
+.admission-section h2 { font-size: 1.1rem; font-weight: 700; }
+.admission-section header p { font-size: .87rem; line-height: 1.64; margin-top: 5px; }
+
+.admission-section ul { display: flex; flex-direction: column; gap: 10px; }
+.admission-section li {
+  position: relative;
+  padding-left: 24px;
+  font-size: .89rem;
+  line-height: 1.62;
+  color: var(--text-2);
+}
+.admission-section li::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--purple);
+}
+
+@media (max-width: 1080px) {
+  .admission-cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 860px) {
+  .admission-sections { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 620px) {
+  .admission-cards { grid-template-columns: 1fr; }
+}
